@@ -1,1 +1,17 @@
-Welcome to the rynan4818.github.io wiki!
+# BeatSaber mod 対応状況
+| mod | 1.37.3 |
+| [PlayerInfoViewer](https://github.com/rynan4818/PlayerInfoViewer) | 未確認 |
+| [DataRecorder](https://github.com/rynan4818/DataRecorder) | 未確認 |
+| [HttpPlayButtonStatus](https://github.com/rynan4818/HttpPlayButtonStatus) | 未確認 |
+| [KosorenTool](https://github.com/rynan4818/KosorenTool) | 未確認 |
+| [StagePositionViewer](https://github.com/rynan4818/StagePositionViewer) | 未確認 |
+| [BSAlarmClock](https://github.com/rynan4818/BSAlarmClock) | 未確認 |
+| [AutoItControl](https://github.com/rynan4818/AutoItControl) | 未確認 |
+| [CustomSongTimeEvents](https://github.com/rynan4818/CustomSongTimeEvents) | 未確認 |
+| [CO2CounterStatus](https://github.com/rynan4818/CO2CounterStatus) | 未確認 |
+| [HDTCounter](https://github.com/rynan4818/HDTCounter) | 未確認 |
+| [CutSpeedCounter](https://github.com/rynan4818/CutSpeedCounter) | 未確認 |
+| [MovementRecorder](https://github.com/rynan4818/MovementRecorder) | 未確認 |
+| [Camera2TransparencyPatch](https://github.com/rynan4818/Camera2TransparencyPatch) | 未確認 |
+| [CustomAvatarsLeftHandPatch](https://github.com/rynan4818/CustomAvatarsLeftHandPatch) | 未確認 |
+| [CustomAvatarHandPosesStopPatch](https://github.com/rynan4818/CustomAvatarHandPosesStopPatch) | 未確認 |
