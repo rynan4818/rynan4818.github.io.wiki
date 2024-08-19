@@ -1,5 +1,6 @@
 # BeatSaber mod 対応状況
 | mod | 1.37.3 |
+| --- | ------ |
 | [PlayerInfoViewer](https://github.com/rynan4818/PlayerInfoViewer) | 未確認 |
 | [DataRecorder](https://github.com/rynan4818/DataRecorder) | 未確認 |
 | [HttpPlayButtonStatus](https://github.com/rynan4818/HttpPlayButtonStatus) | 未確認 |
