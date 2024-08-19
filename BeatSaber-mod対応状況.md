@@ -1,5 +1,5 @@
 # BeatSaber mod 対応状況
-| mod | 1.35.0 | 1.37.1 | 1.37.２ | 1.37.3 |
+| mod | 1.35.0 | 1.37.1 | 1.37.2 | 1.37.3 |
 | --- | ------ | ------ | ------ | ------ |
 | [PlayerInfoViewer](https://github.com/rynan4818/PlayerInfoViewer) | ◯ | ◯ | ◯| 未確認 |
 | [DataRecorder](https://github.com/rynan4818/DataRecorder) | ◯| ◯ | ◯ | 未確認 |
