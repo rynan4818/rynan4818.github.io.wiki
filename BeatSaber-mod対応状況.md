@@ -15,5 +15,4 @@ BeatSaber1.29.1は全て対応
 | [CutSpeedCounter](https://github.com/rynan4818/CutSpeedCounter) | ◯ | 未確認 | 未確認 | 未確認 | 未確認 |
 | [MovementRecorder](https://github.com/rynan4818/MovementRecorder) | ◯ | 未確認 | 未確認 | 未確認 | 未確認 |
 | [Camera2TransparencyPatch](https://github.com/rynan4818/Camera2TransparencyPatch) | ◯ | 未確認 | 未確認 | 未確認 | 未確認 |
-| [CustomAvatarsLeftHandPatch](https://github.com/rynan4818/CustomAvatarsLeftHandPatch) | ◯ | 未確認 | 未確認 | 未確認 | 未確認 |
 | [CustomAvatarHandPosesStopPatch](https://github.com/rynan4818/CustomAvatarHandPosesStopPatch) | ◯ | 未確認 | 未確認 | 未確認 | 未確認 |
