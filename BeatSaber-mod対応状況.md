@@ -3,7 +3,7 @@ BeatSaber1.29.1は全て対応。
 
 | mod | 1.31.1 | 1.34.2 | 1.35.0 | 1.36.2 | 1.37.1 | 1.37.3 | 1.37.5 |
 | --- | ------ | ------ | ------ | ------ | ------ | ------ | ------ |
-| [PlayerInfoViewer](https://github.com/rynan4818/PlayerInfoViewer) | ◯ | 　 | ◯ | 　 |  ◯| ◯ | 未確認 |
+| [PlayerInfoViewer](https://github.com/rynan4818/PlayerInfoViewer) | ◯ | ◯ | ◯ | ◯ | ◯ | ◯ | 未確認 |
 | [DataRecorder](https://github.com/rynan4818/DataRecorder) | ◯ | ◯ | ◯ | ◯ | ◯ | ◯ | 未確認 |
 | [HttpPlayButtonStatus](https://github.com/rynan4818/HttpPlayButtonStatus) | ◯ | ◯ | ◯ | ◯ | ◯ | ◯ | 未確認 | 未確認 |
 | [KosorenTool](https://github.com/rynan4818/KosorenTool) | ◯ | 　 | ◯ | 　 | 未確認 | 未確認 | 未確認 |
