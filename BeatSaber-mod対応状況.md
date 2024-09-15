@@ -5,7 +5,7 @@ BeatSaber1.29.1は全て対応。
 | --- | ------ | ------ | ------ | ------ | ------ | ------ | ------ |
 | [PlayerInfoViewer](https://github.com/rynan4818/PlayerInfoViewer) | ◯ | ◯ | ◯ | ◯ | ◯ | ◯ | 未確認 |
 | [DataRecorder](https://github.com/rynan4818/DataRecorder) | ◯ | ◯ | ◯ | ◯ | ◯ | ◯ | 未確認 |
-| [HttpPlayButtonStatus](https://github.com/rynan4818/HttpPlayButtonStatus) | ◯ | ◯ | ◯ | ◯ | ◯ | ◯ | 未確認 | 未確認 |
+| [HttpPlayButtonStatus](https://github.com/rynan4818/HttpPlayButtonStatus) | ◯ | ◯ | ◯ | ◯ | ◯ | ※1 | 未確認 | 未確認 |
 | [KosorenTool](https://github.com/rynan4818/KosorenTool) | ◯ | ◯ | ◯ | ◯ | ◯ | ◯ | 未確認 |
 | [StagePositionViewer](https://github.com/rynan4818/StagePositionViewer) | △ | 　 | 未確認 | 　 | 未確認 | 未確認 | 未確認 |
 | [BSAlarmClock](https://github.com/rynan4818/BSAlarmClock) | ◯ | ◯ | ◯ | ◯ | ◯ | ◯ | 未確認 |
@@ -17,3 +17,5 @@ BeatSaber1.29.1は全て対応。
 | [MovementRecorder](https://github.com/rynan4818/MovementRecorder) | ◯ | 　 | 未確認 | 　 | 未確認 | 未確認 | 未確認 |
 | [Camera2TransparencyPatch](https://github.com/rynan4818/Camera2TransparencyPatch) | 未確認 | 　 | 未確認 | 　 | 未確認 | 未確認 | 未確認 |
 | [CustomAvatarHandPosesStopPatch](https://github.com/rynan4818/CustomAvatarHandPosesStopPatch) | 未確認 | 　 | 未確認 | 　 | 未確認 | 未確認 | 未確認 |
+
+※1:HttpPlayButtonStatusのBS1.37.3はHttpSiraStatusが非対応
