@@ -14,7 +14,7 @@ BeatSaber`1.29.1`は全て対応。
 | [CO2CounterStatus](https://github.com/rynan4818/CO2CounterStatus) | ◯ | ◯ | ◯ | ◯ | ◯ | ※1 | 未確認 |
 | [HDTCounter](https://github.com/rynan4818/HDTCounter) | 未確認 | 未確認 | 未確認 | 未確認 | 未確認 | 未確認 | 未確認 |
 | [CutSpeedCounter](https://github.com/rynan4818/CutSpeedCounter) | ◯ | ◯ | ◯ | ◯ | ◯ | ◯ | 未確認 |
-| [MovementRecorder](https://github.com/rynan4818/MovementRecorder) | ◯ | ◯ | 未確認 | 　 | 未確認 | 未確認 | 未確認 |
+| [MovementRecorder](https://github.com/rynan4818/MovementRecorder) | ◯ | ◯ | ◯ | ◯ | ◯ | ◯ | 未確認 |
 | [Camera2TransparencyPatch](https://github.com/rynan4818/Camera2TransparencyPatch) | 未確認 | 　 | 未確認 | 　 | 未確認 | 未確認 | 未確認 |
 | [CustomAvatarHandPosesStopPatch](https://github.com/rynan4818/CustomAvatarHandPosesStopPatch) | 未確認 | 　 | 未確認 | 　 | 未確認 | 未確認 | 未確認 |
 
