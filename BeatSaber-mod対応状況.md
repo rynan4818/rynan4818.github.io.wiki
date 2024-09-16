@@ -19,3 +19,4 @@ BeatSaber`1.29.1`は全て対応。
 | [CustomAvatarHandPosesStopPatch](https://github.com/rynan4818/CustomAvatarHandPosesStopPatch) | 未確認 | 　 | 未確認 | 　 | 未確認 | 未確認 | 未確認 |
 
 ※1:BS1.37.3はHttpSiraStatusが非対応(1.37.3環境でビルドし直せば動作)
+※2:HDTCounterはHeadDistanceTravelledの対応次第確認
