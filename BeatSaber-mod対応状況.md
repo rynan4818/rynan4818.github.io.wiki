@@ -1,10 +1,10 @@
 BeatSaber`1.29.1`は全て対応。
 私の現在のプレイ環境が1.29.1のため、最新版への対応が遅めです
 
-| mod | 1.31.1 | `1.34.2` | 1.35.0 | 1.36.2 | `1.37.1` | 1.37.3 | 1.37.4 |
+| mod | 1.31.1 | `1.34.2` | 1.35.0 | 1.36.2 | `1.37.1` | 1.37.3 | 1.37.4-5 |
 | --- | ------ | ------ | ------ | ------ | ------ | ------ | ------ |
 | [PlayerInfoViewer](https://github.com/rynan4818/PlayerInfoViewer) | ◯ | ◯ | ◯ | ◯ | ◯ | ◯ | 対応中 |
-| [DataRecorder](https://github.com/rynan4818/DataRecorder) | ◯ | ◯ | ◯ | ◯ | ◯ | ◯ | 未確認 |
+| [DataRecorder](https://github.com/rynan4818/DataRecorder) | ◯ | ◯ | ◯ | ◯ | ◯ | ◯ | ◯ |
 | [HttpPlayButtonStatus](https://github.com/rynan4818/HttpPlayButtonStatus) | ◯ | ◯ | ◯ | ◯ | ◯ | ※1 | 未確認 | 未確認 |
 | [KosorenTool](https://github.com/rynan4818/KosorenTool) | ◯ | ◯ | ◯ | ◯ | ◯ | ◯ | 未確認 |
 | [StagePositionViewer](https://github.com/rynan4818/StagePositionViewer) | △ | △ | △ | △ | △ | △ | 未確認 |
