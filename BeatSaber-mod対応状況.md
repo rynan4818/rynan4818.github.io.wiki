@@ -6,7 +6,7 @@ BeatSaber`1.29.1`は全て対応。
 | [PlayerInfoViewer](https://github.com/rynan4818/PlayerInfoViewer) | ◯ | ◯ | ◯ | ◯ | ◯ | ◯ | 対応中 |
 | [DataRecorder](https://github.com/rynan4818/DataRecorder) | ◯ | ◯ | ◯ | ◯ | ◯ | ◯ | ◯ |
 | [HttpPlayButtonStatus](https://github.com/rynan4818/HttpPlayButtonStatus) | ◯ | ◯ | ◯ | ◯ | ◯ | ※1 | 対応中 |
-| [KosorenTool](https://github.com/rynan4818/KosorenTool) | ◯ | ◯ | ◯ | ◯ | ◯ | ◯ | 未確認 |
+| [KosorenTool](https://github.com/rynan4818/KosorenTool) | ◯ | ◯ | ◯ | ◯ | ◯ | ◯ | ◯ |
 | [StagePositionViewer](https://github.com/rynan4818/StagePositionViewer) | △ | △ | △ | △ | △ | △ | 未確認 |
 | [BSAlarmClock](https://github.com/rynan4818/BSAlarmClock) | ◯ | ◯ | ◯ | ◯ | ◯ | ◯ | 未確認 |
 | [AutoItControl](https://github.com/rynan4818/AutoItControl) | ◯ | ◯ | 非対応 | ◯ | ◯ | ◯ | 未確認 |
