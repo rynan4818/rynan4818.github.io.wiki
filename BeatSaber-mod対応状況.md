@@ -9,8 +9,8 @@ BeatSaber`1.29.1`は全て対応。
 | [KosorenTool](https://github.com/rynan4818/KosorenTool) | ◯ | ◯ | ◯ | ◯ | ◯ | ◯ | ◯ |
 | [StagePositionViewer](https://github.com/rynan4818/StagePositionViewer) | △ | △ | △ | △ | △ | △ | △ |
 | [BSAlarmClock](https://github.com/rynan4818/BSAlarmClock) | ◯ | ◯ | ◯ | ◯ | ◯ | ◯ | ◯ |
-| [AutoItControl](https://github.com/rynan4818/AutoItControl) | ◯ | ◯ | 非対応 | ◯ | ◯ | ◯ | 未確認 |
-| [CustomSongTimeEvents](https://github.com/rynan4818/CustomSongTimeEvents) | ◯ | ◯ | 非対応 | ◯ | ◯ | ◯ | 未確認 |
+| [AutoItControl](https://github.com/rynan4818/AutoItControl) | ◯ | ◯ | 非対応 | ◯ | ◯ | ◯ | ◯ |
+| [CustomSongTimeEvents](https://github.com/rynan4818/CustomSongTimeEvents) | ◯ | ◯ | 非対応 | ◯ | ◯ | ◯ | ◯ |
 | [CO2CounterStatus](https://github.com/rynan4818/CO2CounterStatus) | ◯ | ◯ | ◯ | ◯ | ◯ | ※1 | 未確認 |
 | [HDTCounter](https://github.com/rynan4818/HDTCounter) | 未確認 | 未確認 | 未確認 | 未確認 | 未確認 | 未確認 | 未確認 |
 | [CutSpeedCounter](https://github.com/rynan4818/CutSpeedCounter) | ◯ | ◯ | ◯ | ◯ | ◯ | ◯ | 未確認 |
