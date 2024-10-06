@@ -15,7 +15,7 @@ BeatSaber`1.29.1`は全て対応。
 | [HDTCounter](https://github.com/rynan4818/HDTCounter) | 非対応 | 非対応 | 非対応 | 非対応 | ◯ | ◯ | 未確認 |
 | [CutSpeedCounter](https://github.com/rynan4818/CutSpeedCounter) | ◯ | ◯ | ◯ | ◯ | ◯ | ◯ | ◯ |
 | [MovementRecorder](https://github.com/rynan4818/MovementRecorder) | ◯ | ◯ | ◯ | ◯ | ◯ | ◯ | ◯ |
-| [Camera2TransparencyPatch](https://github.com/rynan4818/Camera2TransparencyPatch) | ◯ | ◯ | ◯ | ◯ | ◯ | ◯ | 未確認 |
-| [CustomAvatarHandPosesStopPatch](https://github.com/rynan4818/CustomAvatarHandPosesStopPatch) | 非対応 | 非対応 | 非対応 | 非対応 | ◯ | ◯ | 未確認 |
+| [Camera2TransparencyPatch](https://github.com/rynan4818/Camera2TransparencyPatch) | ◯ | ◯ | ◯ | ◯ | ◯ | ◯ | ◯ |
+| [CustomAvatarHandPosesStopPatch](https://github.com/rynan4818/CustomAvatarHandPosesStopPatch) | 非対応 | 非対応 | 非対応 | 非対応 | ◯ | ◯ | ◯ |
 
 ※1:BS1.37.3はHttpSiraStatusが非対応(1.37.3環境でビルドし直せば動作)
