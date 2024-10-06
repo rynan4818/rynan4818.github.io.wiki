@@ -12,7 +12,7 @@ BeatSaber`1.29.1`は全て対応。
 | [AutoItControl](https://github.com/rynan4818/AutoItControl) | ◯ | ◯ | 非対応 | ◯ | ◯ | ◯ | ◯ |
 | [CustomSongTimeEvents](https://github.com/rynan4818/CustomSongTimeEvents) | ◯ | ◯ | 非対応 | ◯ | ◯ | ◯ | ◯ |
 | [CO2CounterStatus](https://github.com/rynan4818/CO2CounterStatus) | ◯ | ◯ | ◯ | ◯ | ◯ | ※1 | 対応中 |
-| [HDTCounter](https://github.com/rynan4818/HDTCounter) | 非対応 | 非対応 | 非対応 | 非対応 | ◯ | ◯ | 未確認 |
+| [HDTCounter](https://github.com/rynan4818/HDTCounter) | 非対応 | 非対応 | 非対応 | 非対応 | ◯ | ◯ | 対応中 |
 | [CutSpeedCounter](https://github.com/rynan4818/CutSpeedCounter) | ◯ | ◯ | ◯ | ◯ | ◯ | ◯ | ◯ |
 | [MovementRecorder](https://github.com/rynan4818/MovementRecorder) | ◯ | ◯ | ◯ | ◯ | ◯ | ◯ | ◯ |
 | [Camera2TransparencyPatch](https://github.com/rynan4818/Camera2TransparencyPatch) | ◯ | ◯ | ◯ | ◯ | ◯ | ◯ | ◯ |
