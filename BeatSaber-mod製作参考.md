@@ -10,6 +10,10 @@
 
     これも記事内で説明がありますが、modを作るためのVisualStudioのテンプレートです。コメントの日本語化＋Zenject用追加テンプレートの[BSIPA-PluginTemplates](https://github.com/rynan4818/BSIPA-PluginTemplates)を私の方でも公開していますので、こちらも参考にどうぞ。
 
+- [dnSpy](https://github.com/dnSpy/dnSpy)
+
+    記事内で解説されていますが、BeatSaber本体のアセンブリを逆コンパイルするツールです。modはゲーム本体の機能を触ることが大半なので必須ツールになります。dnSpyの使い方ですが、ネットで検索すると対象のDLLやEXEを書き換える記事が多いですが、mod製作でやりたいことは解析です。基本的にSearchとAnalyzeを使うのですが、[ソースコード解析](https://w.atwiki.jp/bannerlord/pages/85.html)が一番わかりやすいです。
+
 - [Harmony2](https://harmony.pardeike.net/)
 
     BeatSaber本体や他のプラグインの挙動を変更したい場合のパッチツールです。BSIPAと一緒にインストールされます。実際にはHarmony2のフォーク版の[HarmonyX](https://github.com/BepInEx/HarmonyX)がインストールされます。基本的な使い方はHarmony2のマニュアルを見てください。
