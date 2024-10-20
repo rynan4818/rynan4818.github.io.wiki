@@ -23,7 +23,7 @@
 - [BepInEx.AssemblyPublicizer.MSBuild](https://www.nuget.org/packages/BepInEx.AssemblyPublicizer.MSBuild)
 
     BeatSaber本体や他のmodのDLLを参照アセンブリに加える際に、privateやinternalなどのアクセス制限をpublic化してくれるライブラリ。
-    VisualStudioのNuGetでインストールして、csprojのpublic化したいアセンブリに`<Publicize>True</Publicize>`を追加するとpublic化されます
+    VisualStudioのNuGetでインストールして、csprojのpublic化したいアセンブリに`<Publicize>True</Publicize>`を追加するとpublic化されます。
     ちなみに、2024/10/21現在Ver0.4.2だと動作しないので、一つ前の0.4.1を使用してください。
 
 - [SiraUtil-Docs](https://github.com/ProjectSIRA/SiraUtil-Docs/tree/main/docs)
