@@ -1,0 +1,23 @@
+- [冴えないModの作り方 ～Beat Saber～](https://note.com/denpadokei/n/n65de5120b5d5)
+
+    デンパ時計さんのmodの作り方note記事。2022年の記事ですが環境構築は今も変わりません。
+- [Harmony2](https://harmony.pardeike.net/)
+
+    BeatSaber本体や他のプラグインの挙動を変更したい場合のパッチツールです。BSIPAと一緒にインストールされます。実際にはHarmony2のフォーク版の[HarmonyX](https://github.com/BepInEx/HarmonyX)がインストールされます。基本的な使い方はHarmony2のマニュアルを見てください。
+- [Harmony(MOD)メモ](https://seesaawiki.jp/mod_memo/d/Harmony%28MOD%29%A5%E1%A5%E2)
+
+    他のゲームの記事ですが、Harmonyの使い方の参考になります。BeatSaberでmod製作に関する日本語のこういう記事は無いので、他のUnityゲーム向けのmod記事も参考にします。
+- [BepInEx.AssemblyPublicizer.MSBuild](https://www.nuget.org/packages/BepInEx.AssemblyPublicizer.MSBuild)
+
+    BeatSaber本体や他のmodのDLLを参照アセンブリに加える際に、privateやinternalなどのアクセス制限をpublic化してくれるライブラリ。
+    VisualStudioのNuGetでインストールして、csprojのpublic化したいアセンブリに`<Publicize>True</Publicize>`を追加するとpublic化されます
+
+- [SiraUtil-Docs](https://github.com/ProjectSIRA/SiraUtil-Docs/tree/main/docs)
+
+    [SiraUtil](https://github.com/Auros/SiraUtil)の使い方のマニュアル。古い記事なので変わってる部分もあるので注意です。BeatSaberはZenjectを使っているので、mod製作でもZenjectを使ったほうが都合が良いことが多いです。でもZenjectはよくわからずに使うと問題があるので、多少なりとも勉強が必要です。Zenjectを使わなくもmodは作れますが、オープンソースになっているBeatSaberのmodの大半がZenjectを使っているので、ならったほうが色々楽です。
+
+- [RuntimeUnityEditor](https://github.com/Caeden117/RuntimeUnityEditor)
+
+    BeatSaberの起動中にUnityEditorの様にゲームオブジェクトのインスペクターの内容を表示できます。[BSMGでビルドしたものが貼られています](https://discord.com/channels/441805394323439646/443146108420620318/870865024908927018)
+
+BeatSaberのmod製作はC#、Unity、mod特有のライブラリやツールの知識が必要で敷居が高いです。参考記事は皆無に近いです。手がかりは他のmodのソースコードになるので、作りたい機能に似たものを他のmodのソースを参考にすることが多々あります。私のmodも全てOSSにしているのは、私もそうやって他を参考したので、他の人の参考なればと思ってそうしています。
