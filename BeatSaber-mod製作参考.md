@@ -1,6 +1,15 @@
 - [冴えないModの作り方 ～Beat Saber～](https://note.com/denpadokei/n/n65de5120b5d5)
 
     デンパ時計さんのmodの作り方note記事。2022年の記事ですが環境構築は今も変わりません。
+
+- [BeatSaberModdingTools](https://github.com/Zingabopp/BeatSaberModdingTools)
+
+    上の記事でインストール説明がありますが、BeatSaber用のModを作るためのVisualStudio用のツールです。modのcsprojではBeatSaberのインストールパスとして`BeatSaberDir`を設定するようになっていますが、そのパスを設定するための*.csproj.userを自動的に作成できる機能があります。（最近はうまく動作しないこともある？) 他にBeatSaber用の参照アセンブリ(DLL)を追加するメニュー（これが一番良く使う）が追加されます。
+
+- [UnityModdingTools.Templates.BeatSaber](https://marketplace.visualstudio.com/items?itemName=Zingabopp.BeatSaberModTemplates)
+
+    これも記事内で説明がありますが、modを作るためのVisualStudioのテンプレートです。コメントの日本語化＋Zenject用追加テンプレートの[BSIPA-PluginTemplates](https://github.com/rynan4818/BSIPA-PluginTemplates)を私の方でも公開していますので、こちらも参考にどうぞ。
+
 - [Harmony2](https://harmony.pardeike.net/)
 
     BeatSaber本体や他のプラグインの挙動を変更したい場合のパッチツールです。BSIPAと一緒にインストールされます。実際にはHarmony2のフォーク版の[HarmonyX](https://github.com/BepInEx/HarmonyX)がインストールされます。基本的な使い方はHarmony2のマニュアルを見てください。
