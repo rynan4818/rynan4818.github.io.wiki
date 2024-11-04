@@ -17,9 +17,12 @@
 - [Harmony2](https://harmony.pardeike.net/)
 
     BeatSaber本体や他のプラグインの挙動を変更したい場合のパッチツールです。BSIPAと一緒にインストールされます。実際にはHarmony2のフォーク版の[HarmonyX](https://github.com/BepInEx/HarmonyX)がインストールされます。基本的な使い方はHarmony2のマニュアルを見てください。
-- [Harmony(MOD)メモ](https://seesaawiki.jp/mod_memo/d/Harmony%28MOD%29%A5%E1%A5%E2)
 
     他のゲームの記事ですが、Harmonyの使い方の参考になります。BeatSaberでmod製作に関する日本語のこういう記事は無いので、他のUnityゲーム向けのmod記事も参考にします。
+
+    - [Harmonyフレームワークの使い方](https://github.com/pasaran66088459/how_to_create_oni_mods_japanese/blob/master/harmony_flamework_guide.md)
+    - [Harmony(MOD)メモ](https://seesaawiki.jp/mod_memo/d/Harmony%28MOD%29%A5%E1%A5%E2)
+
 - [BepInEx.AssemblyPublicizer.MSBuild](https://www.nuget.org/packages/BepInEx.AssemblyPublicizer.MSBuild)
 
     BeatSaber本体や他のmodのDLLを参照アセンブリに加える際に、privateやinternalなどのアクセス制限をpublic化してくれるライブラリ。
