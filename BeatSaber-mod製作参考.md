@@ -4,7 +4,7 @@
 
 - [BeatSaberModdingTools](https://github.com/Zingabopp/BeatSaberModdingTools)
 
-    上の記事でインストール説明がありますが、BeatSaber用のModを作るためのVisualStudio用のツールです。modのcsprojではBeatSaberのインストールパスとして`BeatSaberDir`を設定するようになっていますが、そのパスを設定するための*.csproj.userを自動的に作成できる機能があります。（最近はうまく動作しないこともある？) 他にBeatSaber用の参照アセンブリ(DLL)を追加するメニュー（これが一番良く使う）が追加されます。
+    上の記事でインストール説明がありますが、BeatSaber用のModを作るためのVisualStudio用のツールです。modのcsprojではBeatSaberのインストールパスとして`BeatSaberDir`を設定するようになっていますが、そのパスを設定するための*.csproj.userを自動的に作成できる機能があります。（最近はうまく動作しないこともある？) 他にBeatSaber用の参照アセンブリ(DLL)を追加するメニュー（これが一番良く使う）が追加されます。このツールですがBSManagerがインストールされていない環境ではエラーになるようです。デンパ時計さんが[修正版](https://github.com/denpadokei/BeatSaberModdingTools/releases)をリリースしています。
 
 - [UnityModdingTools.Templates.BeatSaber](https://marketplace.visualstudio.com/items?itemName=Zingabopp.BeatSaberModTemplates)
 
