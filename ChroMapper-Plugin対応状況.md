@@ -1,5 +1,5 @@
-| Plugin | 0.9.690 | 0.10.763 | 0.10.779 |
-| ------ | ------- | -------- | -------- |
+| Plugin | 0.9.690 | 0.10.763 | 0.10.779 | 0.11.793 |
+| ------ | ------- | -------- | -------- | -------- |
 | [ChroMapper-CameraMovement](https://github.com/rynan4818/ChroMapper-CameraMovement) | 1.11.2 | 1.11.3 | 1.11.4 |
 | [ChroMapper-HalfJumpDurationMark](https://github.com/rynan4818/ChroMapper-HalfJumpDurationMark) | 1.0.1 | 1.0.1 | 1.0.1 |
 | [ChroMapper-SongDataChanger](https://github.com/rynan4818/ChroMapper-SongDataChanger) | 非対応 | 0.1.1 | 0.1.1 |
