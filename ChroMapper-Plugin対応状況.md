@@ -8,5 +8,5 @@
 | [ChroMapper-RhythmMarker](https://github.com/rynan4818/ChroMapper-RhythmMarker) | 0.1.1 | 0.1.1 | 0.1.1 |
 | [ChroMapper-SettingTweaks](https://github.com/rynan4818/ChroMapper-SettingTweaks) | 0.3.0 | 0.3.0 | 0.3.0 | 0.3.0 | 0.3.0 |
 | [ChroMapper-VRMAvatar](https://github.com/rynan4818/ChroMapper-VRMAvatar) | 1.0.1 | 1.0.2 | 1.0.2 | 1.0.2 | 1.0.2 |
-| [CustomSongTimeEvents](https://github.com/rynan4818/CustomSongTimeEvents) | 0.2.0 | 0.2.0 | 0.2.0 | 0.2.0 |
+| [CustomSongTimeEvents](https://github.com/rynan4818/CustomSongTimeEvents) | 0.2.0 | 0.2.0 | 0.2.0 | 0.2.0 | 0.3.2 |
 | [ChroMapper-PrecisionStepAdditions](https://github.com/rynan4818/ChroMapper-PrecisionStepAdditions) | 0.0.2 | 0.0.2 | 0.0.2 | 0.0.2 | 0.0.2 |
