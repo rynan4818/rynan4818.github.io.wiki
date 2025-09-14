@@ -8,7 +8,7 @@ BeatSaber`1.29.1`は全て対応。
 | [HttpPlayButtonStatus](https://github.com/rynan4818/HttpPlayButtonStatus)                     | ◯        | ◯        | 非対応    | 非対応  | ◯       | ◯       |
 | [KosorenTool](https://github.com/rynan4818/KosorenTool)                                       | ◯        | ◯        | ◯        | ◯      | ◯       | △       |
 | [StagePositionViewer](https://github.com/rynan4818/StagePositionViewer)                       | △        | △        | △        | △      | △       | △       |
-| [BSAlarmClock](https://github.com/rynan4818/BSAlarmClock)                                     | ◯        | ◯        | ◯        | ◯      | ◯       |
+| [BSAlarmClock](https://github.com/rynan4818/BSAlarmClock)                                     | ◯        | ◯        | ◯        | ◯      | ◯       | ◯       |
 | [AutoItControl](https://github.com/rynan4818/AutoItControl)                                   | ◯        | ◯        | ◯        | ◯      | 
 | [CustomSongTimeEvents](https://github.com/rynan4818/CustomSongTimeEvents)                     | ◯        | ◯        | ◯        | ◯      | 
 | [CO2CounterStatus](https://github.com/rynan4818/CO2CounterStatus)                             | ◯        | ◯        | ◯        | ◯      | 
