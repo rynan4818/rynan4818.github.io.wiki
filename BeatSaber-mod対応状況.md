@@ -1,14 +1,14 @@
 BeatSaber`1.29.1`は全て対応。
 私の現在のプレイ環境が1.29.1のため、最新版への対応が遅めです。空欄は未確認
 
-| mod                                                                                           | `1.34.2`  | `1.37.1`  | 1.37.4-5  | 1.38.0  | 1.39.0-1 | 1.40.0-3 |
-| --------------------------------------------------------------------------------------------- | --------- | --------- | --------- | ------- | ------ | ------ |
-| [PlayerInfoViewer](https://github.com/rynan4818/PlayerInfoViewer)                             | ◯        | ◯        | ◯        | ◯      | ◯     | ◯     |
-| [DataRecorder](https://github.com/rynan4818/DataRecorder)                                     | ◯        | ◯        | ◯        | ◯      | ◯     | ◯     |
-| [HttpPlayButtonStatus](https://github.com/rynan4818/HttpPlayButtonStatus)                     | ◯        | ◯        | 非対応    | 非対応  | ◯     | ◯     |
-| [KosorenTool](https://github.com/rynan4818/KosorenTool)                                       | ◯        | ◯        | ◯        | ◯      | ◯     | △     |
-| [StagePositionViewer](https://github.com/rynan4818/StagePositionViewer)                       | △        | △        | △        | △      |
-| [BSAlarmClock](https://github.com/rynan4818/BSAlarmClock)                                     | ◯        | ◯        | ◯        | ◯      | ◯     |
+| mod                                                                                           | `1.34.2`  | `1.37.1`  | 1.37.4-5  | 1.38.0  | 1.39.0-1 | 1.40.0-8 |
+| --------------------------------------------------------------------------------------------- | --------- | --------- | --------- | ------- | -------- | ------ |
+| [PlayerInfoViewer](https://github.com/rynan4818/PlayerInfoViewer)                             | ◯        | ◯        | ◯        | ◯      | ◯       | ◯     |
+| [DataRecorder](https://github.com/rynan4818/DataRecorder)                                     | ◯        | ◯        | ◯        | ◯      | ◯       | ◯     |
+| [HttpPlayButtonStatus](https://github.com/rynan4818/HttpPlayButtonStatus)                     | ◯        | ◯        | 非対応    | 非対応  | ◯       | ◯     |
+| [KosorenTool](https://github.com/rynan4818/KosorenTool)                                       | ◯        | ◯        | ◯        | ◯      | ◯       | △     |
+| [StagePositionViewer](https://github.com/rynan4818/StagePositionViewer)                       | △        | △        | △        | △      | △       | △     |
+| [BSAlarmClock](https://github.com/rynan4818/BSAlarmClock)                                     | ◯        | ◯        | ◯        | ◯      | ◯       |
 | [AutoItControl](https://github.com/rynan4818/AutoItControl)                                   | ◯        | ◯        | ◯        | ◯      |
 | [CustomSongTimeEvents](https://github.com/rynan4818/CustomSongTimeEvents)                     | ◯        | ◯        | ◯        | ◯      |
 | [CO2CounterStatus](https://github.com/rynan4818/CO2CounterStatus)                             | ◯        | ◯        | ◯        | ◯      |
