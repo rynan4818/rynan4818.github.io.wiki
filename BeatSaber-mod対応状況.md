@@ -11,7 +11,7 @@ BeatSaber`1.29.1`は全て対応。
 | [BSAlarmClock](https://github.com/rynan4818/BSAlarmClock)                                     | ◯        | ◯        | ◯        | ◯      | ◯       | ◯       |
 | [AutoItControl](https://github.com/rynan4818/AutoItControl)                                   | ◯        | ◯        | ◯        | ◯      | ◯       | ◯       |
 | [CustomSongTimeEvents](https://github.com/rynan4818/CustomSongTimeEvents)                     | ◯        | ◯        | ◯        | ◯      | ◯       | ◯       |
-| [CO2CounterStatus](https://github.com/rynan4818/CO2CounterStatus)                             | ◯        | ◯        | ◯        | ◯      | 
+| [CO2CounterStatus](https://github.com/rynan4818/CO2CounterStatus)                             | ◯        | ◯        | ◯        | ◯      | ◯       | ◯       |
 | [HDTCounter](https://github.com/rynan4818/HDTCounter)                                         | 非対応    | ◯        |           |         | 
 | [CutSpeedCounter](https://github.com/rynan4818/CutSpeedCounter)                               | ◯        | ◯        | ◯        | ◯      | 
 | [MovementRecorder](https://github.com/rynan4818/MovementRecorder)                             | ◯        | ◯        | ◯        | ◯      | 
