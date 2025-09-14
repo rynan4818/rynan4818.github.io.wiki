@@ -1,4 +1,4 @@
-| Plugin | 0.9.690 | 0.10.763 | 0.10.779 | 0.11.793 | 0.12.874 |
+| Plugin | 0.9.690 | 0.10.763 | 0.10.779 | 0.11.793 | 0.12.874-0.13.892 |
 | ------ | ------- | -------- | -------- | -------- | -------- |
 | [ChroMapper-CameraMovement](https://github.com/rynan4818/ChroMapper-CameraMovement) | 1.11.2 | 1.11.3 | 1.11.4 | 1.11.4 | 1.11.5 |
 | [ChroMapper-HalfJumpDurationMark](https://github.com/rynan4818/ChroMapper-HalfJumpDurationMark) | 1.0.1 | 1.0.1 | 1.0.1 | 1.0.1 | 1.1.0 |
