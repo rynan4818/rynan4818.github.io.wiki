@@ -6,6 +6,7 @@ BeatSaber`1.29.1`は全て対応。
 | [PlayerInfoViewer](https://github.com/rynan4818/PlayerInfoViewer)                             | ◯        | ◯        | ◯        | ◯      | ◯       | ◯       |
 | [DataRecorder](https://github.com/rynan4818/DataRecorder)                                     | ◯        | ◯        | ◯        | ◯      | ◯       | ◯       |
 | [HttpPlayButtonStatus](https://github.com/rynan4818/HttpPlayButtonStatus)                     | ◯        | ◯        | 非対応    | 非対応  | ◯       | ◯       |
+| [JBSLViewer](https://github.com/rynan4818/JBSLViewer)                                         | ◯        | ◯        | ◯        | ◯      | ◯       | ◯       |
 | [KosorenTool](https://github.com/rynan4818/KosorenTool)                                       | ◯        | ◯        | ◯        | ◯      | ◯       | △       |
 | [StagePositionViewer](https://github.com/rynan4818/StagePositionViewer)                       | △        | △        | △        | △      | △       | △       |
 | [BSAlarmClock](https://github.com/rynan4818/BSAlarmClock)                                     | ◯        | ◯        | ◯        | ◯      | ◯       | ◯       |
@@ -13,11 +14,10 @@ BeatSaber`1.29.1`は全て対応。
 | [CustomSongTimeEvents](https://github.com/rynan4818/CustomSongTimeEvents)                     | ◯        | ◯        | ◯        | ◯      | ◯       | ◯       |
 | [CO2CounterStatus](https://github.com/rynan4818/CO2CounterStatus)                             | ◯        | ◯        | ◯        | ◯      | ◯       | ◯       |
 | [HDTCounter](https://github.com/rynan4818/HDTCounter)                                         | 非対応    | ◯        | 非対応    | 非対応  | 1.39.1◯ | ◯       |
-| [CutSpeedCounter](https://github.com/rynan4818/CutSpeedCounter)                               | ◯        | ◯        | ◯        | ◯      |
+| [CutSpeedCounter](https://github.com/rynan4818/CutSpeedCounter)                               | ◯        | ◯        | ◯        | ◯      | ◯       | ◯       |
 | [MovementRecorder](https://github.com/rynan4818/MovementRecorder)                             | ◯        | ◯        | ◯        | ◯      |
 | [Camera2TransparencyPatch](https://github.com/rynan4818/Camera2TransparencyPatch)             | ◯        | ◯        | ◯        | ◯      |
 | [CustomAvatarHandPosesStopPatch](https://github.com/rynan4818/CustomAvatarHandPosesStopPatch) | 非対応    | ◯        | ◯        | ◯      |
-| [JBSLViewer](https://github.com/rynan4818/JBSLViewer)                                         | ◯        | ◯        | ◯        | ◯      | ◯       | ◯       |
 | [ViewerCountDisplay](https://github.com/rynan4818/ViewerCountDisplay)                         | ◯        | ◯        | ◯        | ◯      | ◯       | ◯       |
 
 ◯:完全対応   △:一部機能制限
