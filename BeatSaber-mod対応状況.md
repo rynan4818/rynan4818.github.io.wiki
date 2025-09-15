@@ -18,6 +18,6 @@ BeatSaber`1.29.1`は全て対応。
 | [MovementRecorder](https://github.com/rynan4818/MovementRecorder)                             | ◯        | ◯        | ◯        | ◯      | ◯       | ◯       |
 | [ViewerCountDisplay](https://github.com/rynan4818/ViewerCountDisplay)                         | ◯        | ◯        | ◯        | ◯      | ◯       | ◯       |
 | [Camera2TransparencyPatch](https://github.com/rynan4818/Camera2TransparencyPatch)             | ◯        | ◯        | ◯        | ◯      | ◯       | ◯       |
-| [CustomAvatarHandPosesStopPatch](https://github.com/rynan4818/CustomAvatarHandPosesStopPatch) | 非対応    | ◯        | ◯        | ◯      |
+| [CustomAvatarHandPosesStopPatch](https://github.com/rynan4818/CustomAvatarHandPosesStopPatch) | 非対応    | ◯        | ◯        | ◯      | ◯       | ◯       |
 
 ◯:完全対応   △:一部機能制限
