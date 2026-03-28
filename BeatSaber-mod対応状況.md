@@ -4,6 +4,9 @@ BeatSaber`1.29.1`は全て対応。
 | mod                                                                                           | `1.34.2`  | `1.37.1`  | 1.37.4-5  | 1.38.0  | 1.39.0-1 | `1.40.0-8` |
 | --------------------------------------------------------------------------------------------- | --------- | --------- | --------- | ------- | -------- | -------- |
 | [PlayerInfoViewer](https://github.com/rynan4818/PlayerInfoViewer)                             | ◯        | ◯        | ◯        | ◯      | ◯       | ◯       |
+| [ModsTabSorter](https://github.com/rynan4818/ModsTabSorter)                                   | ◯        | ◯        | ◯        | ◯      | ◯       | ◯       |
+| [CameraSongScript](https://github.com/rynan4818/CameraSongScript)                             | ◯        | ◯        | ◯        | ◯      | ◯       | ◯       |
+| [BS-CameraMovement](https://github.com/rynan4818/BS-CameraMovement)                           | ◯        | ◯        | ◯        | ◯      | ◯       | ◯       |
 | [DataRecorder](https://github.com/rynan4818/DataRecorder)                                     | ◯        | ◯        | ◯        | ◯      | ◯       | ◯       |
 | [HttpPlayButtonStatus](https://github.com/rynan4818/HttpPlayButtonStatus)                     | ◯        | ◯        | 非対応    | 非対応  | ◯       | ◯       |
 | [JBSLViewer](https://github.com/rynan4818/JBSLViewer)                                         | ◯        | ◯        | ◯        | ◯      | ◯       | ◯       |
